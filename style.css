@@ -1,0 +1,218 @@
+
+*{
+  box-sizing:border-box;
+}
+html,body{
+  height:100%;
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+  background:white;
+} 
+.app{
+  display:grid;
+  grid-template-columns:260px 1fr;
+  min-height:100vh
+}
+
+/* Sidebar */
+.sidebar{
+  background:white;
+  padding:28px 20px;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between ;
+}
+.logo{
+  font-weight:700;
+  font-size:20px;
+  margin-bottom:10px;
+}
+.logo img{
+  rotate: left;
+  width:100px; height:100px;
+  transform: rotate(-90deg) scaleX(-1);
+}
+.menu{
+  display:flex;
+  flex-direction:column;
+  gap:8px}
+
+.menu-item{
+  background:rgb(233, 231, 231);
+  border:none;
+  padding:12px 10px;
+  text-align:left;
+  border-radius:8px;
+  cursor:pointer;
+  font-size:14px
+}
+.menu-item1{
+  background:transparent;
+  border:none;
+  padding:12px 10px;
+  text-align:left;
+  border-radius:8px;
+  cursor:pointer;
+  font-size:14px
+}
+.menu-item1 img{
+  size:10px;
+  margin-right: 8px;
+  width:15px;
+  height: 15px;
+  
+}
+.menu-item.active{
+  background:navy;
+  color:white;
+}
+.menu-item.active img{
+  size:10px;
+  margin-right: 8px;
+  width:15px;
+  height: 15px;
+  background-color: black;
+}
+.logout{
+  background:rgb(245, 241, 241);
+  border:none;
+  padding:12px 10px;
+  text-align:left;
+  border-radius:8px;
+  cursor:pointer;
+  font-size:14px
+}
+.logout img{
+   size:10px;
+  margin-right: 8px;
+  width:15px;
+  height: 15px;
+  background-color: black;
+}
+
+/* Main */
+.main{
+  padding:20px 28px;
+}
+.topbar{
+  display:flex;
+  justify-content:flex-end;
+  -bottom:18px
+}
+.selects{
+  display:flex;
+  gap:18px;
+  align-items:end;
+}
+.field{
+  display:flex;
+  flex-direction:column;
+}
+.field label{
+  font-size:12px;
+  margin-bottom:6px;
+}
+select{
+  background:white;
+  border:1px solid rgba(255,255,255,0.04);
+  padding:10px 12px;
+  border-radius:8px;
+  min-width:220px;
+}
+
+/* Content */
+.content{
+  display:flex;
+  flex-direction:column;
+  gap:40px;
+}
+.balance-card{
+  background:rgb(252, 251, 251);
+  border:none;
+  padding:12px 10px;
+  text-align:left;
+  border-radius:8px;
+  font-size:14px; 
+  box-sizing: content-box; 
+  display: flex; 
+  flex-direction: row;
+}
+.balance-title{
+  font-size:18px;
+  color:rgb(7, 7, 49); 
+  font-weight: bold;
+}
+.amount-logo img{
+   size:10px;
+  margin-right: 8px;
+  width:35px;
+  height: 35px;
+
+}
+.balance-value{
+  font-size:22px;
+  font-weight:700;
+  margin-top:6px;
+  color:green;
+}
+
+.table-wrap{
+  background:rgba(255,255,255,0.02);
+  padding:18px;
+  border-radius:10px;
+}
+.table-title{
+  margin:0 0 12px 0;
+  font-weight:600;
+  gap:40px;
+}
+.tx-table{
+  width:100%;
+  border-collapse:collapse;
+}
+.tx-table thead th{
+  font-weight:600;
+  text-align:left;
+  padding:12px 8px;
+  font-size:13px;
+  border-bottom:1px solid rgba(255,255,255,0.03);
+  background-color: rgb(212, 210, 210);
+}
+.tx-table tbody td{
+  padding:12px 8px;
+  border-bottom:1px dashed rgba(255,255,255,0.02);
+  font-size:14px
+}
+.tx-table tbody tr td:nth-child(2){
+  color:#2ecc71
+} 
+.no-data{
+  padding:18px;
+}
+
+/* Responsive */
+@media(max-width:900px){
+  .app{
+    grid-template-columns:1fr;
+  }
+  .sidebar{
+    position:relative;
+    flex-direction:row;
+    align-items:center;
+    padding:12px
+  }
+  .menu{
+    flex-direction:row;
+    gap:6px;
+  }
+
+  .topbar{
+    justify-content:flex-start;
+  }
+  .selects{
+    flex-wrap:wrap;
+  }
+  select{
+  min-width:160px;
+  }
+}

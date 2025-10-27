@@ -1,0 +1,62 @@
+{
+  "companies": [
+    {
+      "id": "company-c",
+      "name": "Company Name",
+      "accounts": [
+        {
+          "id": "c-1",
+          "name": "Account Name"
+        }
+        ]
+    },
+  
+    {
+      "id": "company-a",
+      "name": "Company A Pvt Ltd",
+      "accounts": [
+        {
+          "id": "a-1",
+          "name": "Account 1",
+          "balance": "₹ 8,888,888,888",
+          "transactions": [
+            { "date":"07/05/2024 01:04 PM","credit":"₹21,337","balance":"₹21,337","utr":"ACDCF7RRVJ407QHU","acc":"1000000" },
+            { "date":"04/05/2024 12:38 PM","credit":"₹21,337","balance":"₹21,337","utr":"CMS4136431011","acc":"01045LNEFTPL" },
+            { "date":"28/03/2024 05:09 PM","credit":"₹21,337","balance":"₹21,337","utr":"CMS4019464011","acc":"ACT861V9NR6R725C" }
+          ]
+        },
+        {
+          "id": "a-2",
+          "name": "Account 2",
+          "balance": "₹ 5,015.69",
+          "transactions": [
+            { "date":"28/03/2024 05:09 PM","credit":"₹5,015.69","balance":"₹5,015.69","utr":"CMS3596566473","acc":"ACDCF7RRVJ407QHU" },
+            { "date":"19/03/2024 11:33 PM","credit":"₹16,000","balance":"₹16,000","utr":"CMS35938564916","acc":"ACDCF7RRVJ407QHU" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "company-b",
+      "name": "Company B Solutions",
+      "accounts": [
+        {
+          "id": "b-1",
+          "name": "Primary Account",
+          "balance": "₹ 1,234,567",
+          "transactions": [
+            { "date":"10/06/2024 09:12 AM","credit":"₹12,000","balance":"₹1,234,567","utr":"CM123456789","acc":"AC123XYZ987" }
+          ]
+        },
+        {
+          "id": "b-2",
+          "name": "Secondary Account",
+          "balance": "₹ 98,765",
+          "transactions": [
+            { "date":"02/02/2024 08:00 AM","credit":"₹5,000","balance":"₹98,765","utr":"CM987654321","acc":"AC987ZYX321" }
+          ]
+        }
+      ]
+    }
+  ]
+}

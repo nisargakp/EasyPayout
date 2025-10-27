@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>EazyPayouts - Loads</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="logo">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6qilmaHL2kW3_seQ5oT4FP9-ON17g35FqFQ&s">
+        
+        <h3>EazyPayouts</h3>
+      </div>
+      <nav class="menu">
+       <button class="menu-item active"><img src="https://static.vecteezy.com/system/resources/previews/026/633/437/non_2x/export-icon-symbol-design-illustration-vector.jpg">
+       Loads
+    </button>
+    <button class="menu-item">
+       Statements
+    </button>
+    <button class="menu-item1">
+      <img src="https://www.svgrepo.com/show/465582/mobile-data.svg">
+      Transactions
+    </button>
+      </nav>
+      <button class="logout"> <img src="https://www.shutterstock.com/image-vector/log-out-icon-vector-symbol-260nw-1935766162.jpg">Logout</button>
+    </aside>
+    
+
+
+    <main class="main">
+      <header class="topbar">
+        <div class="selects">
+          <div class="field">
+            <label for="companySelect"></label>
+            <select id="companySelect" selected>Company Name</select>
+          </div>
+          <div class="field">
+            <label for="accountSelect"></label>
+            <select id="accountSelect" ><option value="" selected>Account Name</option></select>
+          </div>
+        </div>
+      </header>
+
+      <section class="content">
+        <div class="balance-card">
+          <div class ="amount-logo"><img src="https://icones.pro/wp-content/uploads/2021/03/icone-de-l-argent-symbole-png-orange.png"></div>
+          <div class="Balance">
+          <div class="balance-title">
+            Available Balance</div>
+          <div class="balance-value" id="balanceValue">—</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <h3 class="table-title">Latest Loads are displayed here</h3>
+          <table class="tx-table" aria-describedby="table-desc">
+            <thead>
+              <tr>
+                <th>Date</th>
+                <th>Credit</th>
+                <th>A/c Balance</th>
+                <th>UTR/RRN</th>
+                <th>A/c No / UPI</th>
+              </tr>
+            </thead>
+            <tbody id="txBody">
+             
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
